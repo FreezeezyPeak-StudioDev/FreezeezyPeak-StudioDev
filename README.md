@@ -59,4 +59,70 @@ I'm **FreezeezyPeak** (FreezeezyPeak-StudioDev), an independent developer. I bui
 | Proyecto | Tipo | Descripción |
 |---|---|---|
 | 🎮 [NEXUM-EXTINCTION-DEMO](https://github.com/FreezeezyPeak-StudioDev/NEXUM-EXTINCTION-DEMO) | Juego | Juego hecho con MonoGame |
-| 🌐 [FreezeezyPeak-Web](https
+| 🌐 [FreezeezyPeak-Web](https://github.com/FreezeezyPeak-StudioDev/FreezeezyPeak-Web) | Web | Sitio oficial (Cloudflare Workers) |
+| 🦊 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Extensión | Extensión Firefox de cursores con gatos |
+| 🔐 [DarkBox-Pass](https://github.com/FreezeezyPeak-StudioDev/DarkBox-Pass) | App | Gestor de contraseñas C#/WPF (AES-256-GCM) |
+| 🧮 [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | Herramienta | Calculadora en x86-64 Assembly |
+
+---
+
+### 🛠️ Tecnologías
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,python,godot,unity,vscode,git,github,cloudflare,supabase" />
+</p>
+
+<p align="center">
+  <strong>👑 Motor principal</strong><br>
+  <img src="https://github.com/FreezeezyPeak-StudioDev/NEXUM-EXTINCTION-DEMO/blob/main/MonoGame_Logo.svg.webp?raw=true" width="90">
+  <br>
+  <a href="https://community.monogame.net/">MonoGame</a> (Open Source)
+</p>
+
+---
+
+### 📊 Estadísticas
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=FreezeezyPeak-StudioDev&show_icons=true&theme=github-dark&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FreezeezyPeak-StudioDev&layout=compact&theme=github-dark&title_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&hide_border=true" />
+</p>
+
+### 🐍 Contribuciones
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/output/github-contribution-grid-snake.svg">
+    <img alt="github-snake" src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
+</p>
+
+---
+
+### 🔗 Enlaces
+
+| | |
+|---|---|
+| 🌐 **Web** | [freezeezypeak-web.freezeezypeak.workers.dev](https://freezeezypeak-web.freezeezypeak.workers.dev/) |
+| 📺 **YouTube** | [youtube.com/@FreezeezyPeak](https://www.youtube.com/@FreezeezyPeak) |
+| 🏢 **Organización** | [github.com/FreezeezyPeak](https://github.com/FreezeezyPeak) |
+| 📦 **Todos mis repos** | [github.com/FreezeezyPeak-StudioDev](https://github.com/FreezeezyPeak-StudioDev?tab=repositories) |
+| 📚 **Info extendida** | [Info-Freezeezy-PeaK](https://github.com/FreezeezyPeak-StudioDev/Info-Freezeezy-PeaK) |
+| 🦊 **Firefox Add-ons** | [addons.mozilla.org](https://addons.mozilla.org/es-ES/firefox/user/20170408/) |
+| 🔶 **GitLab** | [gitlab.com/freezeezypeak.studiodev](https://gitlab.com/freezeezypeak.studiodev) |
+| ✉️ **Email** | freezeezypeak.studiodev@gmail.com |
+
+---
+
+<div align="center">
+
+<strong>Made with ❄️ by Freezeezy Peak</strong><br>
+<a href="https://freezeezypeak-web.freezeezypeak.workers.dev/">🌐 Web</a> |
+<a href="https://github.com/FreezeezyPeak">🏢 Org</a> |
+<a href="https://github.com/FreezeezyPeak-StudioDev">🐙 GitHub</a> |
+<a href="https://www.youtube.com/@FreezeezyPeak">📺 YouTube</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58A6FF&height=110&section=footer&text=FreezeezyPeak&fontSize=30&fontColor=ffffff" width="100%" />
+
+</div>
