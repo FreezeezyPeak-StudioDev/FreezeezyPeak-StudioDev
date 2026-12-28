@@ -66,11 +66,10 @@ Mi sitio web reúne todo en un solo lugar. Estas son sus secciones principales:
 | 🎮 [NEXUM-EXTINCTION-DEMO](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | Videojuego desarrollado con MonoGame (demo en preparación) |
 | 🌐 [FreezeezyPeak-Web](https://freezeezypeak-web.freezeezypeak.workers.dev/) | Sitio web oficial con Cloudflare Workers |
 | 🦊 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Extensión de cursores para Firefox |
-| 🔐 [DarkBox-Pass](https://freezeezypeak-web.freezeezypeak.workers.dev/page/2-apps/apps.html) | Gestor de contraseñas C#/WPF (proyecto privado) |
+| ❄️ [DarkSnowF](https://github.com/FreezeezyPeak-StudioDev/DarkSnowF) | Página de inicio personalizada para Firefox (código abierto, GPL-3.0) |
 | 🧮 [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | Calculadora en ensamblador x86-64 |
 | 🎨 [Test-MonoGame](https://github.com/FreezeezyPeak-StudioDev/Test-MonoGame) | Experimentos con MonoGame |
 
-<!-- Los repositorios de NEXUM-EXTINCTION-DEMO, FreezeezyPeak-Web y DarkBox-Pass dan 404 desde fuera
      (son privados). Cuando alguno sea público, cambia su enlace al repositorio en GitHub. -->
 
 ### 🛠️ Tecnologías
@@ -126,7 +125,7 @@ My website brings everything together in one place. These are its main sections:
 | 🎮 [NEXUM-EXTINCTION-DEMO](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | Game developed with MonoGame (demo in preparation) |
 | 🌐 [FreezeezyPeak-Web](https://freezeezypeak-web.freezeezypeak.workers.dev/) | Official website powered by Cloudflare Workers |
 | 🦊 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Firefox cursor extension |
-| 🔐 [DarkBox-Pass](https://freezeezypeak-web.freezeezypeak.workers.dev/page/2-apps/apps.html) | C#/WPF password manager (private project) |
+| ❄️ [DarkSnowF](https://github.com/FreezeezyPeak-StudioDev/DarkSnowF) | Customizable start page for Firefox (open source, GPL-3.0) |
 | 🧮 [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | x86-64 Assembly calculator |
 | 🎨 [Test-MonoGame](https://github.com/FreezeezyPeak-StudioDev/Test-MonoGame) | MonoGame experiments |
 
@@ -171,7 +170,7 @@ My website brings everything together in one place. These are its main sections:
 ## 📊 Estadísticas / Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=FreezeezyPeak-StudioDev&theme=github-dark&hide_border=true&background=15181C&ring=9FB3C8&fire=E0E7EC&currStreakNum=F0F2F4&sideNums=F0F2F4&currStreakLabel=9FB3C8&sideLabels=9FB3C8&dates=8A939C"
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FreezeezyPeak-StudioDev&theme=github-dark&hide_border=true&background=15181C&ring=9FB3C8&fire=E0E7EC&currStreakNum=F0F2F4&sideNums=F0F2F4&currStreakLabel=9FB3C8&sideLabels=9FB3C8&dates=8A939C"
     alt="GitHub Contribution Statistics">
 </p>
 
