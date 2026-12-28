@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/main/FreezeezyPeak.png" width="320" alt="FreezeezyPeak StudioDev">
+<img src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/main/logo_freezeezypeak_HD.png" width="140" alt="FreezeezyPeak StudioDev Logo">
 
 <br>
 
-<img src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/main/logo_freezeezypeak_HD.png" width="140" alt="FreezeezyPeak StudioDev Logo">
+<img src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/main/FreezeezyPeak.png" width="320" alt="FreezeezyPeak StudioDev">
 
 # FreezeezyPeak StudioDev
 
