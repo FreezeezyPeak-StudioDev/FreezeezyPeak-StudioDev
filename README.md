@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://freezeezypeak-web.freezeezypeak.workers.dev/resources/backgrounds/backgrounds-baner-1-opt.jpg" width="100%" alt="FreezeezyPeak - monta帽as">
+<img src="https://freezeezypeak-web.freezeezypeak.workers.dev/resources/backgrounds/backgrounds-baner-1-opt.jpg" width="100%" alt="FreezeezyPeak - montañas">
 
 <br>
 
@@ -8,11 +8,11 @@
 
 # FreezeezyPeak StudioDev
 
-**Game Development 路 Apps 路 Extensions 路 Open Source**
+**Game Development · Apps · Extensions · Open Source**
 
 <p>
-  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/">馃寪 Website</a> 路
-  <a href="https://github.com/FreezeezyPeak-StudioDev?tab=repositories">馃摝 Repositories</a>
+  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/">🌐 Website</a> ·
+  <a href="https://github.com/FreezeezyPeak-StudioDev?tab=repositories">📦 Repositories</a>
 </p>
 
 <p>
@@ -28,78 +28,77 @@
 </p>
 
 <p>
-  <a href="#es">馃嚜馃嚫 Espa帽ol</a> &nbsp;|&nbsp;
-  <a href="#en">馃嚭馃嚫 English</a>
+  <a href="#es">🇪🇸 Español</a> &nbsp;|&nbsp;
+  <a href="#en">🇺🇸 English</a>
 </p>
 
 </div>
 
 ---
 
-## <a id="es"></a>馃嚜馃嚫 Espa帽ol
+## <a id="es"></a>🇪🇸 Español
 
 **Hola, soy FreezeezyPeak (FreezeezyPeak-StudioDev).**
 
-Desarrollo videojuegos, aplicaciones y extensiones. Trabajo principalmente con **C#, MonoGame y tecnolog铆as web**.
+Desarrollo videojuegos, aplicaciones y extensiones. Trabajo principalmente con **C#, MonoGame y tecnologías web**.
 
-> Code 路 Create 路 Open Source
+> Code · Create · Open Source
 
 Actualmente trabajo en **NEXUM-EXTINCTION-DEMO** y en mi sitio web oficial.
 
 ### Explora el portal
 
-Mi sitio web re煤ne todo en un solo lugar. Estas son sus secciones principales:
+Mi sitio web reúne todo en un solo lugar. Estas son sus secciones principales:
 
 | | | | |
 |:-:|:-:|:-:|:-:|
 | [**Juegos**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | [**Apps**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/2-apps/apps.html) | [**Extensiones**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/18-extensiones/extensiones.html) | [**Mods**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/3-mods/mods.html) |
-| [**Herramientas Web**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/4-herramientas-web/herramientas-web.html) | [**Gu铆as**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/10-guias/guias.html) | [**Actualizaciones**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/9-actualizaciones/actualizaciones.html) | [**Pr贸ximamente**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/12-proximamente/proximamente.html) |
+| [**Herramientas Web**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/4-herramientas-web/herramientas-web.html) | [**Guías**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/10-guias/guias.html) | [**Actualizaciones**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/9-actualizaciones/actualizaciones.html) | [**Próximamente**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/12-proximamente/proximamente.html) |
 
 <p align="center">
-  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/"><b>Entrar al portal 鈫?/b></a>
+  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/"><b>Entrar al portal →</b></a>
 </p>
 
-### 馃殌 Proyectos
+### 🚀 Proyectos
 
-| Proyecto | Descripci贸n |
+| Proyecto | Descripción |
 |---|---|
-| 馃幃 [NEXUM-EXTINCTION-DEMO](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | Videojuego desarrollado con MonoGame (demo en preparaci贸n) |
-| 馃寪 [FreezeezyPeak-Web](https://freezeezypeak-web.freezeezypeak.workers.dev/) | Sitio web oficial con Cloudflare Workers |
-| 馃 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Extensi贸n de cursores para Firefox |
-| 鉂勶笍 [DarkSnowF](https://github.com/FreezeezyPeak-StudioDev/DarkSnowF) | P谩gina de inicio personalizada para Firefox (c贸digo abierto, GPL-3.0) |
-| 馃М [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | Calculadora en ensamblador x86-64 |
-| 馃帹 [Test-MonoGame](https://github.com/FreezeezyPeak-StudioDev/Test-MonoGame) | Experimentos con MonoGame |
-
-### 馃洜锔?Tecnolog铆as
+| 🎮 [NEXUM-EXTINCTION-DEMO](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | Videojuego desarrollado con MonoGame (demo en preparación) |
+| 🌐 [FreezeezyPeak-Web](https://freezeezypeak-web.freezeezypeak.workers.dev/) | Sitio web oficial con Cloudflare Workers |
+| 🦊 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Extensión de cursores para Firefox |
+| ❄️ [DarkSnowF](https://github.com/FreezeezyPeak-StudioDev/DarkSnowF) | Página de inicio personalizada para Firefox (código abierto, GPL-3.0) |
+| 🧮 [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | Calculadora en ensamblador x86-64 |
+| 🎨 [Test-MonoGame](https://github.com/FreezeezyPeak-StudioDev/Test-MonoGame) | Experimentos con MonoGame |
+### 🛠️ Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,python,godot,unity,vscode,github,cloudflare&theme=dark" alt="Tecnolog铆as">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,python,godot,unity,vscode,github,cloudflare&theme=dark" alt="Tecnologías">
 </p>
 
 <p align="center">
-  <a href="https://community.monogame.net/">MonoGame</a> 路 Motor principal para desarrollo de videojuegos
+  <a href="https://community.monogame.net/">MonoGame</a> · Motor principal para desarrollo de videojuegos
 </p>
 
-### 馃敆 Enlaces
+### 🔗 Enlaces
 
-- 馃寪 [Sitio web](https://freezeezypeak-web.freezeezypeak.workers.dev/)
-- 馃彚 [Organizaci贸n](https://github.com/FreezeezyPeak)
-- 馃摝 [Repositorios](https://github.com/FreezeezyPeak-StudioDev?tab=repositories)
-- 馃摎 [Informaci贸n](https://github.com/FreezeezyPeak/Info-Freezeezy-PeaK)
-- 馃摵 [YouTube](https://www.youtube.com/@FreezeezyPeak)
-- 馃 [Firefox](https://addons.mozilla.org/es-ES/firefox/user/20170408/)
-- 馃 [GitLab](https://gitlab.com/freezeezypeak.studiodev)
-- 鉁夛笍 freezeezypeak.studiodev@gmail.com
+- 🌐 [Sitio web](https://freezeezypeak-web.freezeezypeak.workers.dev/)
+- 🏢 [Organización](https://github.com/FreezeezyPeak)
+- 📦 [Repositorios](https://github.com/FreezeezyPeak-StudioDev?tab=repositories)
+- 📚 [Información](https://github.com/FreezeezyPeak/Info-Freezeezy-PeaK)
+- 📺 [YouTube](https://www.youtube.com/@FreezeezyPeak)
+- 🦊 [Firefox](https://addons.mozilla.org/es-ES/firefox/user/20170408/)
+- 🦊 [GitLab](https://gitlab.com/freezeezypeak.studiodev)
+- ✉️ freezeezypeak.studiodev@gmail.com
 
 ---
 
-## <a id="en"></a>馃嚭馃嚫 English
+## <a id="en"></a>🇺🇸 English
 
 **Hi, I'm FreezeezyPeak (FreezeezyPeak-StudioDev).**
 
 I develop games, applications, and extensions, primarily using **C#, MonoGame, and web technologies**.
 
-> Code 路 Create 路 Open Source
+> Code · Create · Open Source
 
 I'm currently working on **NEXUM-EXTINCTION-DEMO** and my official website.
 
@@ -113,44 +112,44 @@ My website brings everything together in one place. These are its main sections:
 | [**Web Tools**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/4-herramientas-web/herramientas-web.html) | [**Guides**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/10-guias/guias.html) | [**Updates**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/9-actualizaciones/actualizaciones.html) | [**Coming soon**](https://freezeezypeak-web.freezeezypeak.workers.dev/page/12-proximamente/proximamente.html) |
 
 <p align="center">
-  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/"><b>Enter the portal 鈫?/b></a>
+  <a href="https://freezeezypeak-web.freezeezypeak.workers.dev/"><b>Enter the portal →</b></a>
 </p>
 
-### 馃殌 Projects
+### 🚀 Projects
 
 | Project | Description |
 |---|---|
-| 馃幃 [NEXUM-EXTINCTION-DEMO](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | Game developed with MonoGame (demo in preparation) |
-| 馃寪 [FreezeezyPeak-Web](https://freezeezypeak-web.freezeezypeak.workers.dev/) | Official website powered by Cloudflare Workers |
-| 馃 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Firefox cursor extension |
-| 鉂勶笍 [DarkSnowF](https://github.com/FreezeezyPeak-StudioDev/DarkSnowF) | Customizable start page for Firefox (open source, GPL-3.0) |
-| 馃М [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | x86-64 Assembly calculator |
-| 馃帹 [Test-MonoGame](https://github.com/FreezeezyPeak-StudioDev/Test-MonoGame) | MonoGame experiments |
+| 🎮 [NEXUM-EXTINCTION-DEMO](https://freezeezypeak-web.freezeezypeak.workers.dev/page/1-juegos/juegos.html) | Game developed with MonoGame (demo in preparation) |
+| 🌐 [FreezeezyPeak-Web](https://freezeezypeak-web.freezeezypeak.workers.dev/) | Official website powered by Cloudflare Workers |
+| 🦊 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) | Firefox cursor extension |
+| ❄️ [DarkSnowF](https://github.com/FreezeezyPeak-StudioDev/DarkSnowF) | Customizable start page for Firefox (open source, GPL-3.0) |
+| 🧮 [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) | x86-64 Assembly calculator |
+| 🎨 [Test-MonoGame](https://github.com/FreezeezyPeak-StudioDev/Test-MonoGame) | MonoGame experiments |
 
-### 馃洜锔?Technologies
+### 🛠️ Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,python,godot,unity,vscode,github,cloudflare&theme=dark" alt="Technologies">
 </p>
 
 <p align="center">
-  <a href="https://community.monogame.net/">MonoGame</a> 路 Main game development framework
+  <a href="https://community.monogame.net/">MonoGame</a> · Main game development framework
 </p>
 
-### 馃敆 Links
+### 🔗 Links
 
-- 馃寪 [Website](https://freezeezypeak-web.freezeezypeak.workers.dev/)
-- 馃彚 [Organization](https://github.com/FreezeezyPeak)
-- 馃摝 [Repositories](https://github.com/FreezeezyPeak-StudioDev?tab=repositories)
-- 馃摎 [Studio information](https://github.com/FreezeezyPeak/Info-Freezeezy-PeaK)
-- 馃摵 [YouTube](https://www.youtube.com/@FreezeezyPeak)
-- 馃 [Firefox](https://addons.mozilla.org/es-ES/firefox/user/20170408/)
-- 馃 [GitLab](https://gitlab.com/freezeezypeak.studiodev)
-- 鉁夛笍 freezeezypeak.studiodev@gmail.com
+- 🌐 [Website](https://freezeezypeak-web.freezeezypeak.workers.dev/)
+- 🏢 [Organization](https://github.com/FreezeezyPeak)
+- 📦 [Repositories](https://github.com/FreezeezyPeak-StudioDev?tab=repositories)
+- 📚 [Studio information](https://github.com/FreezeezyPeak/Info-Freezeezy-PeaK)
+- 📺 [YouTube](https://www.youtube.com/@FreezeezyPeak)
+- 🦊 [Firefox](https://addons.mozilla.org/es-ES/firefox/user/20170408/)
+- 🦊 [GitLab](https://gitlab.com/freezeezypeak.studiodev)
+- ✉️ freezeezypeak.studiodev@gmail.com
 
 ---
 
-## 馃悕 Contribution Snake
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -165,7 +164,7 @@ My website brings everything together in one place. These are its main sections:
 
 ---
 
-## 馃搳 Estad铆sticas / Statistics
+## 📊 Estadísticas / Statistics
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=FreezeezyPeak-StudioDev&theme=github-dark&hide_border=true&background=15181C&ring=9FB3C8&fire=E0E7EC&currStreakNum=F0F2F4&sideNums=F0F2F4&currStreakLabel=9FB3C8&sideLabels=9FB3C8&dates=8A939C"
@@ -176,14 +175,13 @@ My website brings everything together in one place. These are its main sections:
 
 <div align="center">
 
-**Made with 鉂勶笍 by FreezeezyPeak**
+**Made with ❄️ by FreezeezyPeak**
 
-[馃寪 Website](https://freezeezypeak-web.freezeezypeak.workers.dev/) 路
-[馃彚 Organization](https://github.com/FreezeezyPeak) 路
-[馃悪 GitHub](https://github.com/FreezeezyPeak-StudioDev) 路
-[馃摵 YouTube](https://www.youtube.com/@FreezeezyPeak)
+[🌐 Website](https://freezeezypeak-web.freezeezypeak.workers.dev/) ·
+[🏢 Organization](https://github.com/FreezeezyPeak) ·
+[🐙 GitHub](https://github.com/FreezeezyPeak-StudioDev) ·
+[📺 YouTube](https://www.youtube.com/@FreezeezyPeak)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1214,100:2B3440&height=90&section=footer" width="100%" alt="">
 
 </div>
-
