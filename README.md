@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58A6FF&height=220&section=header&text=FreezeezyPeak%20StudioDev&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Game%20Dev%20%E2%80%A2%20Apps%20%E2%80%A2%20Extensions%20%E2%80%A2%20Open%20Source&descAlignY=62&descSize=15" width="100%" />
 
@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/FreezeezyPeak/Info-Freezeezy-PeaK/main/logo_freezeezy.png" width="150">
   &nbsp;
-  <a href="https://github.com/FreezeezyPeak"><img src="https://avatars.githubusercontent.com/u/285267012?s=96&v=4" width="64" style="border-radius:50%;border:2px solid #58A6FF" /></a>
+  <a href="https://github.com/FreezeezyPeak"><img src="https://avatars.githubusercontent.com/u/285267012?s=96&v=4" width="64" style="border-radius:50%" /></a>
 </p>
 
 <p align="center">
@@ -37,7 +37,8 @@
 </p>
 
 <p align="center">
-  <a href="#es"><b>🇪🇸 Español</b></a> &nbsp;|&nbsp; <a href="#en"><b>🇺🇸 English</b></a>
+  <a href="#es"><b>🇪🇸 Español</b></a> &nbsp;|&nbsp;
+  <a href="#en"><b>🇺🇸 English</b></a>
 </p>
 
 </div>
@@ -48,7 +49,7 @@
 
 **👋 Hola, soy FreezeezyPeak (FreezeezyPeak-StudioDev)** — **Game Dev | Apps | Extensions | MonoGame/C#**
 
-> *"Code • Create • Open Source"*
+> "Code • Create • Open Source"
 
 🔥 Ahora mismo trabajo en **NEXUM-EXTINCTION-DEMO** (MonoGame) y en mi **web oficial**.
 
@@ -73,24 +74,15 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,python,godot,unity,vscode,github,workers" />
 </p>
+
 <p align="center">
   👑 <a href="https://community.monogame.net/">MonoGame</a> (Open Source) ·
   <img src="https://github.com/FreezeezyPeak-StudioDev/NEXUM-EXTINCTION-DEMO/blob/main/MonoGame_Logo.svg.webp?raw=true" width="60">
 </p>
 
-### 📊 Estadísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=FreezeezyPeak-StudioDev&show_icons=true&theme=github-dark&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&hide_border=true" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FreezeezyPeak-StudioDev&layout=compact&theme=github-dark&title_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FreezeezyPeak-StudioDev&theme=github-dark&title_color=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=c9d1d9&bg_color=0d1117&hide_border=true" />
-</p>
-
 ### 🏆 Logros
 
-⚡ Quickdraw · 🦈 Pull Shark · 🃏 YOLO · 🧠 Galaxy Brain · 🤝 Pair Extraordinaire → [ver en GitHub](https://github.com/FreezeezyPeak-StudioDev?tab=achievements)
+⚡ Quickdraw · 🦈 Pull Shark · 🃏 YOLO · 🧠 Galaxy Brain · 🤝 Pair Extraordinaire → [Ver en GitHub](https://github.com/FreezeezyPeak-StudioDev?tab=achievements)
 
 ---
 
@@ -98,14 +90,14 @@
 
 **👋 Hi, I'm FreezeezyPeak (FreezeezyPeak-StudioDev)** — **Game Dev | Apps | Extensions | MonoGame/C#**
 
-> *"Code • Create • Open Source"*
+> "Code • Create • Open Source"
 
 🔥 Currently working on **NEXUM-EXTINCTION-DEMO** (MonoGame) and my **official website**.
 
 ### 🚀 Projects
 
 - 🎮 [NEXUM-EXTINCTION-DEMO](https://github.com/FreezeezyPeak-StudioDev/NEXUM-EXTINCTION-DEMO) — MonoGame game
-- 🌐 [FreezeezyPeak-Web](https://github.com/FreezeezyPeak-StudioDev/FreezeezyPeak-Web) — official site (Cloudflare Workers)
+- 🌐 [FreezeezyPeak-Web](https://github.com/FreezeezyPeak-StudioDev/FreezeezyPeak-Web) — Official site (Cloudflare Workers)
 - 🦊 [CatCursorF](https://github.com/FreezeezyPeak-StudioDev/CatCursorF) — Firefox cursor extension
 - 🔐 [DarkBox-Pass](https://github.com/FreezeezyPeak-StudioDev/DarkBox-Pass) — C#/WPF password manager
 - 🧮 [CalculadorFreezeezyPeak-ASM](https://github.com/FreezeezyPeak-StudioDev/CalculadorFreezeezyPeak-ASM) — x86-64 ASM calculator
@@ -120,15 +112,25 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,python,godot,unity,vscode,github,workers" />
 </p>
-👑 [MonoGame](https://community.monogame.net/) (Open Source) — main engine
 
-### 📊 Stats
-
-See the charts in the **🇪🇸 Spanish section above** ↑
+👑 [MonoGame](https://community.monogame.net/) (Open Source) — Main engine.
 
 ### 🏆 Achievements
 
-⚡ Quickdraw · 🦈 Pull Shark · 🃏 YOLO · 🧠 Galaxy Brain · 🤝 Pair Extraordinaire → [view on GitHub](https://github.com/FreezeezyPeak-StudioDev?tab=achievements)
+⚡ Quickdraw · 🦈 Pull Shark · 🃏 YOLO · 🧠 Galaxy Brain · 🤝 Pair Extraordinaire → [View on GitHub](https://github.com/FreezeezyPeak-StudioDev?tab=achievements)
+
+---
+
+## 📊 Estadísticas / Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=FreezeezyPeak-StudioDev&show_icons=true&theme=github_dark&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FreezeezyPeak-StudioDev&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FreezeezyPeak-StudioDev&theme=github-dark&hide_border=true" />
+</p>
 
 ---
 
