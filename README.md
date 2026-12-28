@@ -6,7 +6,6 @@
 
 <img src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/main/FreezeezyPeak.png" width="320" alt="FreezeezyPeak StudioDev">
 
-# FreezeezyPeak StudioDev
 
 **Game Development · Apps · Extensions · Open Source**
 
