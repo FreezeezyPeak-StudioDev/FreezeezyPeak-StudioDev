@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://freezeezypeak-web.freezeezypeak.workers.dev/resources/backgrounds/backgrounds-baner-1-opt.jpg" width="100%" alt="FreezeezyPeak - montañas">
+<img src="https://raw.githubusercontent.com/FreezeezyPeak-StudioDev/FreezeezyPeak-StudioDev/main/FreezeezyPeak.png" width="100%" alt="FreezeezyPeak StudioDev">
 
 <br>
 
